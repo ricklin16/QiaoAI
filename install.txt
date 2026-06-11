@@ -1,0 +1,14 @@
+1 下载并安装trae ide
+1 安装node.js（v22.18.0默认安装npx，将安装目录添加到Path中）
+2 安装UVX（pip install uv，默认安装uvx，版本同uv）
+   在ide中配置MCP:trends-hub，hotnews，lark
+
+4 使用powershell，允许临时运行脚本和恢复禁止运行脚本
+  Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
+
+Set-ExecutionPolicy -ExecutionPolicy Restricted
+
+https://blog.csdn.net/m0_63764493/article/details/146146244
+
+
+

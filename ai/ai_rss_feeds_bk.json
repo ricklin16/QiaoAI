@@ -1,0 +1,126 @@
+{
+  "ai_rss_feeds": {
+    "academic_research": [
+      {
+        "name": "arXiv - stat.ML (Statistics & Machine Learning)",
+        "url": "https://arxiv.org/rss/stat.ML",
+        "description": "Latest preprints in statistical machine learning."
+      },
+      {
+        "name": "arXiv - cs.LG (Machine Learning)",
+        "url": "https://arxiv.org/rss/cs.LG",
+        "description": "Computer science research on machine learning."
+      },
+      {
+        "name": "arXiv - cs.CV (Computer Vision)",
+        "url": "https://arxiv.org/rss/cs.CV",
+        "description": "Latest computer vision research papers."
+      },
+      {
+        "name": "arXiv - cs.CL (Computational Linguistics)",
+        "url": "https://arxiv.org/rss/cs.CL",
+        "description": "Natural language processing and AI linguistics."
+      },
+      {
+        "name": "DeepMind Blog",
+        "url": "https://deepmind.com/blog/feed/",
+        "description": "Cutting-edge AI research from DeepMind (e.g., reinforcement learning, AI ethics)."
+      },
+      {
+        "name": "BAIR Blog (Berkeley AI Research)",
+        "url": "https://bair.berkeley.edu/blog/feed.xml",
+        "description": "AI research updates from UC Berkeley."
+      }
+    ],
+    "industry_blogs": [
+      {
+        "name": "Google AI Blog",
+        "url": "https://googleaiblog.blogspot.com/atom.xml",
+        "description": "Google's AI research, including LLMs and AI ethics."
+      },
+      {
+        "name": "AWS Machine Learning Blog",
+        "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+        "description": "Practical ML applications on AWS cloud."
+      },
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/feed.xml",
+        "description": "NLP-focused, covering Transformers and open-source AI models."
+      },
+      {
+        "name": "AssemblyAI Blog",
+        "url": "https://www.assemblyai.com/blog/rss/",
+        "description": "Speech recognition and AI audio processing."
+      }
+    ],
+    "news_and_trends": [
+      {
+        "name": "AI Weirdness",
+        "url": "https://www.aiweirdness.com/rss/",
+        "description": "Humorous and unexpected AI behaviors."
+      },
+      {
+        "name": "Analytics India Magazine",
+        "url": "https://analyticsindiamag.com/feed/",
+        "description": "AI industry news and trends in India."
+      },
+      {
+        "name": "AI News",
+        "url": "https://www.artificialintelligence-news.com/feed/rss/",
+        "description": "Global AI industry updates and policy discussions."
+      },
+      {
+        "name": "MIT Technology Review - AI",
+        "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
+        "description": "In-depth analysis of AI advancements."
+      }
+    ],
+    "open_source_and_dev": [
+      {
+        "name": "Fast.ai Blog",
+        "url": "https://www.fast.ai/index.xml",
+        "description": "Practical deep learning tutorials and open-source tools."
+      },
+      {
+        "name": "ML@CMU Blog",
+        "url": "https://blog.ml.cmu.edu/feed",
+        "description": "Machine learning research from Carnegie Mellon University."
+      },
+      {
+        "name": "Explosion (spaCy Developers)",
+        "url": "https://explosion.ai/feed",
+        "description": "NLP tools (e.g., spaCy) and AI engineering practices."
+      }
+    ],
+    "rss_tools_and_aggregators": [
+      {
+        "name": "Zenfeed",
+        "url": "https://zenfeed.xyz",
+        "description": "AI-powered RSS reader with summarization and translation."
+      },
+      {
+        "name": "RLLM (iOS AI RSS Reader)",
+        "url": "N/A (App Store)",
+        "description": "Mobile RSS reader with AI summarization."
+      }
+    ],
+    "chinese_ai_feeds": [
+      {
+        "name": "三花AI快讯 (Sanhua AI News)",
+        "url": "https://sanhua.himrr.com/daily-news/feed",
+        "description": "Chinese AI news and open-source project updates."
+      },
+      {
+        "name": "阮一峰的网络日志 (Ruan YiFeng's Blog)",
+        "url": "https://www.ruanyifeng.com/blog/atom.xml",
+        "description": "Tech trends, programming, and AI insights in Chinese."
+      },
+      {
+        "name": "AI探索站 (AI Exploration Station)",
+        "url": "https://rsshub.app/jike/topic/63579abb6724cc583b9bba9a",
+        "description": "Chinese AI discussions on Jike community (via RSSHub)."
+      }
+    ]
+  }
+}

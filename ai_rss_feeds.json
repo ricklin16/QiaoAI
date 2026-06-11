@@ -1,0 +1,64 @@
+{
+    "general_ai_news": [
+        {
+            "name": "MIT Technology Review - AI",
+            "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
+            "description": "麻省理工科技评论的AI专栏，涵盖前沿AI技术与应用"
+        },
+        {
+            "name": "Wired - AI",
+            "url": "https://www.wired.com/feed/tag/artificial-intelligence/latest/rss",
+            "description": "Wired杂志的AI相关报道，关注AI与社会的交叉话题"
+        },
+        {
+            "name": "AI News",
+            "url": "https://ai-news.net/feed/",
+            "description": "专注于人工智能领域的新闻网站"
+        },
+        {
+            "name": "The Verge - AI",
+            "url": "https://www.theverge.com/ai/index.rss",
+            "description": "The Verge的AI专题，涵盖AI产品与行业动态"
+        }
+    ],
+    "research_papers": [
+        {
+            "name": "arXiv AI Research",
+            "url": "https://arxiv.org/rss/cs.AI",
+            "description": "arXiv计算机科学领域人工智能方向的最新论文"
+        },
+        {
+            "name": "Google AI Blog",
+            "url": "https://ai.googleblog.com/feeds/posts/default",
+            "description": "谷歌AI团队的研究博客与论文发布"
+        },
+        {
+            "name": "DeepMind Blog",
+            "url": "https://www.deepmind.com/blog/rss",
+            "description": "DeepMind的研究进展与论文解读"
+        },
+        {
+            "name": "OpenAI Blog",
+            "url": "https://openai.com/blog/rss/",
+            "description": "OpenAI的技术博客与研究发布"
+        }
+    ],
+    "industry_updates": [
+        {
+            "name": "NVIDIA AI News",
+            "url": "https://blogs.nvidia.com/blog/category/ai/rss/",
+            "description": "NVIDIA在AI领域的技术与产品动态"
+        },
+        {
+            "name": "Microsoft AI Blog",
+            "url": "https://blogs.microsoft.com/ai/feed/",
+            "description": "微软人工智能相关的技术与应用资讯"
+        },
+        {
+            "name": "IBM AI Blog",
+            "url": "https://www.ibm.com/blogs/artificial-intelligence/feed/",
+            "description": "IBM在人工智能领域的研究与应用"
+        }
+    ]
+}
+    
